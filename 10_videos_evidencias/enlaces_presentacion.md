@@ -4,13 +4,14 @@
 
 | Archivo | Descripción |
 | :--- | :--- |
-| [`Presentacion_Proyecto_Final_Epson_SCARA.pdf`](./Presentacion_Proyecto_Final_Epson_SCARA.pdf) | Presentación técnica en formato panorámico 16:9 (10 diapositivas) correspondiente al diseño creado en Canva sobre el proyecto original. |
-| [`Guion_Exposicion_Proyecto_Final.pdf`](./Guion_Exposicion_Proyecto_Final.pdf) | Guión estructurado y distribuido equitativamente para **3 expositores** (~3 minutos por integrante, 9 minutos totales), alineado 1 a 1 con las 10 diapositivas y con guía de preguntas frecuentes. |
+| [`Presentacion_Proyecto_Final_Epson_SCARA.pdf`](./Presentacion_Proyecto_Final_Epson_SCARA.pdf) | Presentación oficial exportada directamente desde Canva (`DAHd8PILCV0`) en formato PDF. |
+| [`Presentacion_Proyecto_Final_Epson_SCARA.pptx`](./Presentacion_Proyecto_Final_Epson_SCARA.pptx) | Presentación oficial exportada directamente desde Canva (`DAHd8PILCV0`) en formato PowerPoint editable (`.pptx`). |
+| [`Guion_Exposicion_Proyecto_Final.pdf`](./Guion_Exposicion_Proyecto_Final.pdf) | Guión distribuido para los **3 integrantes** (Ariel Giovanni Cárdenas Santisteban, Leonardo Acevedo Monroy y José Manuel Rodríguez Sandoval), ~3 minutos por expositor y guía de preguntas frecuentes. |
 
 ## 2. Enlaces directos en Canva (Diseño `DAHd8PILCV0`)
 
-- **Presentación (modo vista):** https://www.canva.com/d/mbdV6Tk8kiAmw8t
-- **Diseño editable en Canva (para editar o descargar como `.pptx` / `.pdf` mediante *Compartir → Descargar*):** https://www.canva.com/d/hq1fk-m00WyqNDa
+- **Presentación (modo vista):** https://www.canva.com/d/nRsIqIUM3UfUYbf
+- **Diseño editable en Canva:** https://www.canva.com/d/vj3g4FsdjO-xynd
 - **Enlace corto:** https://canva.link/q785xkdkar14zqq
 
 ## 3. Video de demostración
