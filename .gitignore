@@ -1,0 +1,8 @@
+# Respaldos automaticos de EPSON RC+ y archivos del sistema
+*.bak
+*.tmp
+Thumbs.db
+Desktop.ini
+.DS_Store
+.vs/
+.vscode/
