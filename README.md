@@ -85,3 +85,4 @@ Este repositorio reúne el desarrollo implementado en **EPSON RC+ 7.5.2** (lengu
 - **Presentación PowerPoint (Canva):** [`10_videos_evidencias/Presentacion_Proyecto_Final_Epson_SCARA.pptx`](10_videos_evidencias/Presentacion_Proyecto_Final_Epson_SCARA.pptx)
 - **Presentación en Canva (Vista):** https://www.canva.com/d/nRsIqIUM3UfUYbf
 - **Presentación en Canva (Edición):** https://www.canva.com/d/vj3g4FsdjO-xynd
+- **Video:** https://youtu.be/ZvyxrcE834w
